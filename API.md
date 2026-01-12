@@ -142,6 +142,7 @@
 * 400 (Bad request) &mdash; тело запроса пустое
 * 400 (Bad request) &mdash; пустое имя файла
 * 400 (Bad request) &mdash; недопустимый тип файла
+* 413 (Request entity too large) &mdash; размер сохраняемого файла, больше свободного места на сервере
 * 500 (Internal error); &mdash; внутренняя ошибка сервиса
 * 503 (Service unavailable) &mdash; файловый сервис недоступен
 
